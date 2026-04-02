@@ -1,0 +1,5 @@
+{
+  "name": "China Railway Invoice Extractor",
+  "description": "纯前端本地处理的中国铁路电子发票助手，支持从ZIP压缩包或PDF文件中自动提取乘车日期，并对发票文件进行重命名打包。",
+  "requestFramePermissions": []
+}
