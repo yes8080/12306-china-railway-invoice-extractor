@@ -1,20 +1,60 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🚄 国铁发票日期提取器 (China Railway Invoice Extractor)
 
-# Run and deploy your AI Studio app
+纯前端本地处理的中国铁路电子发票助手。自动从 PDF 发票中提取乘车日期，并对文件进行重命名和打包，极大简化财务报销与发票归档流程。
 
-This contains everything you need to run your app locally.
+## ✨ 主要特性
 
-View your app in AI Studio: https://ai.studio/apps/fa7f778b-3e05-4c6f-9302-e2f6767e7b4a
+- 🔒 **纯前端处理**：所有 PDF 解析和数据提取均在浏览器本地完成，**绝不上传任何数据到服务器**，百分百保障您的隐私和数据安全。
+- 📁 **批量处理**：支持直接拖拽多个 `.pdf` 文件，或者直接上传包含多张发票的 `.zip` 压缩包。
+- 👁️ **内置预览**：集成 PDF 预览功能，完美支持中文字体（CJK）渲染，方便在重命名和下载前快速核对发票内容。
+- 🏷️ **智能重命名**：自动识别发票中的乘车日期，并将文件重命名为 `YYYYMMDD_原文件名.pdf` 格式。
+- 📦 **一键打包**：处理完成后，支持将所有重命名好的发票一键打包为一个新的 ZIP 文件下载。
 
-## Run Locally
+## 🚀 使用说明
 
-**Prerequisites:**  Node.js
+1. 访问应用页面。
+2. 将国铁电子发票（PDF）或包含发票的压缩包（ZIP）拖拽到页面的上传区域，或点击选择文件。
+3. 系统会自动解析并在列表中展示处理结果。
+4. （可选）点击列表中的“预览”按钮（眼睛图标）核对发票内容。
+5. 点击单个文件的“下载”按钮，或点击左侧的“打包下载全部”按钮获取处理后的文件。
 
+## 🛠️ 技术栈
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+本项目基于现代前端技术栈构建：
+
+- **框架**: React 19 + Vite
+- **样式**: Tailwind CSS + Framer Motion (动画)
+- **图标**: Lucide React
+- **PDF 解析与预览**: `react-pdf` / `pdfjs-dist`
+- **文件处理**: `jszip` (ZIP 解压与打包) + `file-saver` (文件下载)
+
+## 💻 本地开发
+
+1. 克隆项目到本地：
+   ```bash
+   git clone <your-repo-url>
+   cd china-railway-invoice-extractor
+   ```
+
+2. 安装依赖：
+   ```bash
+   npm install
+   ```
+
+3. 启动开发服务器：
+   ```bash
+   npm run dev
+   ```
+
+4. 构建生产版本：
+   ```bash
+   npm run build
+   ```
+
+## 🔒 隐私声明
+
+本项目为纯前端应用，没有任何后端 API 交互。您上传的所有发票文件、解析出的日期数据均只存在于您当前设备的浏览器内存中。刷新或关闭页面后数据即刻销毁，请放心使用。
+
+## 📄 许可证
+
+MIT License
